@@ -5,7 +5,7 @@
 <h1 align="center">SunlightWings</h1>
 
 <div align="center">
-  <sub>Learning always.</sub>
+  <sub>I like Computer Science, Physics, Philosophy. I try to write code sometimes (with Pink Floyd in the background) when GPT annoys me.</sub>
 </div>
 
 ---
